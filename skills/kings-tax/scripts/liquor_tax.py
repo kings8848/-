@@ -118,7 +118,23 @@ def main():
     ap.add_argument("--ratio", type=float, help="기준판매비율(예 0.227). 고시 원문값으로 지정 권장")
     ap.add_argument("--edu", type=float, help="교육세율 강제 지정(0.1 또는 0.3). 미지정 시 시나리오 표시")
     ap.add_argument("--not-eligible", action="store_true", help="전통주 경감 요건 미충족")
+    ap.add_argument("--shortfall", type=float, help="과소신고 부족세액(주세+교육세). 가산세 추정 모드")
+    ap.add_argument("--days", type=int, default=365, help="--shortfall: 납부기한 다음 날부터 납부일까지 일수")
+    ap.add_argument("--fraud", action="store_true", help="--shortfall: 부정행위(40%) 적용")
     a = ap.parse_args()
+
+    if a.shortfall is not None:
+        # 국세기본법 제47조의3(과소신고 10%, 부정 40%), 제47조의4(납부지연 1일 22/100,000) — 🟡 원문 재확인 대상
+        rate = 0.40 if a.fraud else 0.10
+        under = a.shortfall * rate
+        late = a.shortfall * 0.00022 * a.days
+        print("| 항목 | 금액 | 근거(🟡) |\n|---|---|---|")
+        print(f"| 부족세액 | {fmt(a.shortfall)} | 추징 |")
+        print(f"| 과소신고가산세 {rate*100:.0f}% | {fmt(under)} | 국세기본법 제47조의3 |")
+        print(f"| 납부지연가산세 {a.days}일×0.022% | {fmt(late)} | 국세기본법 제47조의4 |")
+        print(f"| **합계** | **{fmt(a.shortfall + under + late)}** | |")
+        print("\n※ 수정신고 시 기간에 따라 과소신고가산세 감면 가능(국세기본법 제48조). 원문 확인 후 적용.")
+        return
 
     prices = [float(p) for p in a.compare.split(",")] if a.compare else [a.price]
     if prices == [None]:
