@@ -1,0 +1,82 @@
+봉신설주 777병 한정판 상세페이지 이미지 프롬프트 10장
+기준 모델: Nano Banana Pro
+
+■ 1번 첫 화면: 새 병
+참조 사진: 새 병 정면, 새 병 45도
+얹을 문구: 봉신설주, 단 777병. / 2027 한정판 앵콜 · 1월 15일–24일
+
+High-end product photograph with a lived-in, editorial feel rather than a sterile catalog look. Shot on a Canon EOS R5 with a 100mm macro lens at f/5.6, single large softbox from the upper left with a black flag on the right creating a deep falloff, visible specular highlight along the bottle shoulder. Natural surface imperfections retained: faint dust, slight reflection variance, uneven surface grain. Use the attached photo of the new bottle as the only bottle reference. Keep the bottle silhouette, glass color, cap and proportions exactly the same as the reference image. A single 750ml bottle of Korean traditional liquor stands slightly right of center on a rough slab of pale granite dusted with fresh snow, the bottle and slab together filling the lower 70% of the frame. A few snow crystals cling to the bottle shoulder and one thin trail of meltwater runs down the glass. Behind it, a cold blue-grey winter dawn falls softly out of focus. The mood is quiet, rare and confident. The camera sits at bottle mid-height. Aspect ratio 3:4, 4K resolution. The upper 30% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 병 모양이 실물과 같은가 / 눈이 병을 가리지 않는가 / 위쪽 여백이 비었는가
+
+■ 2번 한정판의 이유
+참조 사진: 새 병 정면, 새 병 45도, 양조장 내부
+얹을 문구: 이번 앵콜은 777병이 전부입니다. / 다 나가면 닫습니다
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. Use the attached photo of the new bottle as the only bottle reference. Keep the bottle silhouette, glass color, cap and proportions exactly the same as the reference image. A documentary photograph inside a small Korean craft distillery at the end of a bottling day. Several neat rows of identical filled bottles stand on a worn stainless steel worktable, receding into the frame and filling the lower 70%, the nearest bottle sharp and the rest falling into soft focus. The table visibly ends and the space beyond it is empty, so the batch feels small and finite. One bottle in the front row stands slightly out of line. A single high window shaft with visible dust lights the bottles from the left, deep shadow elsewhere. 35mm, f/2.8, standing at 1.3m height. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 병이 모두 같은 모양인가 / 대형 공장처럼 보이지 않는가 / 라벨이 비어 있는가
+
+■ 3번 산돌배
+참조 사진: 산돌배 실물
+얹을 문구: 구룡령 산돌배. / 향과 산미를 맡습니다
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. A candid outdoor photograph in the mountains of Guryongnyeong, Gangwon, Korea, in early October on an overcast afternoon. Freshly hand-picked wild Korean sandolbae pears, small and round, apple-shaped rather than European pear-shaped, with russet green-brown skin and irregular sizes, fill the lower 65% of the frame in a worn woven basket, some still dusty and flecked with leaves. A weathered hand at the right frame edge is placing one more pear in, mid-motion. Behind, a steep forested slope sits out of focus in cool green-grey. 50mm, f/2.8, waist level, 0.8m distance, slight camera shake, flat diffused light. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 서양배 모양이 아닌가 / 손가락이 자연스러운가 / 배 표면이 지나치게 매끈하지 않은가
+
+■ 4번 자색옥수수와 쌀
+참조 사진: 자색옥수수 실물
+얹을 문구: 자색옥수수와 쌀. / 깊이와 균형을 더합니다
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. A quiet documentary still life on an old wooden table in a Korean mountain farmhouse. Four Korean purple corn cobs with husks partly peeled back, deep matte purple and almost burgundy rather than saturated violet, lie across the lower 65% of the frame. Beside them a shallow Korean onggi bowl holds uncooked white rice, with a few grains and loose kernels scattered unevenly on the wood. One cob is cropped by the left frame edge. North-facing window light from the left is the only source, the background falling two stops darker. 50mm, f/4, 40-degree overhead angle, 1.0m distance. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 옥수수가 형광 보라가 아닌가 / 그릇이 한국 옹기인가 / 배치가 너무 가지런하지 않은가
+
+■ 5번 감압증류
+참조 사진: 실제 감압증류기 (필수)
+얹을 문구: 낮은 온도에서 끓였습니다. / 감압증류로 산돌배 향을 맑게
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. A candid documentary photograph of a stainless steel vacuum still running in a one-person Korean distillery. The equipment is a sealed, closed pressure vessel with a round bolted hatch, a small sight glass, insulated pipes and a condenser column, matching the attached distillery photo, and it fills the left 65% of the frame. The steel shows real weld seams, water marks and dull reflections. In the lower right, a continuous thin stream of clear distillate with slight motion blur runs into a glass vessel. A forearm and hand at the frame edge adjust a valve, mid-motion. A single overhead work lamp mixes with cool daylight from a side window, corners falling dark. 35mm, f/2.2, standing eye level. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 구리 증류기로 바뀌지 않았는가 / 실제 설비와 닮았는가 / 계기판에 글자가 생기지 않았는가
+
+■ 6번 옹기 숙성
+참조 사진: 양조장 옹기
+얹을 문구: 그다음은 옹기의 시간.
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. A quiet documentary photograph of the aging area in a Korean mountain distillery. Traditional Korean onggi earthenware jars with a matte dark-brown glaze recede in a row, the nearest jar sharp and filling the lower-left half of the frame, the rest falling into soft focus. The nearest lid is tied down with plain undyed cotton cloth and cord, slightly loose on one side. Fine dust hangs in a single shaft of light, and faint moisture darkens the stone floor. One bare bulb high in the frame is the only source, strong falloff, deep shadow in the corners. 28mm, f/2.8, low angle at 0.6m height. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 중국식 도자기로 바뀌지 않았는가 / 항아리 크기가 자연스러운가 / 글자가 없는가
+
+■ 7번 따르는 순간
+참조 사진: 새 병 정면, 새 병 45도, 술 색상
+얹을 문구: 향이 먼저, 여운이 나중. / 25도 · 750ml
+
+High-end product photograph with a lived-in, editorial feel rather than a sterile catalog look. Shot on a Canon EOS R5 with a 100mm macro lens at f/5.6, single large softbox from the upper left with a black flag on the right creating a deep falloff, visible specular highlight along the bottle shoulder. Natural surface imperfections retained: faint dust, slight reflection variance, uneven surface grain. Use the attached photo of the new bottle as the only bottle reference. Keep the bottle silhouette, glass color, cap and proportions exactly the same as the reference image. A close photograph of pale golden liquor being poured from the bottle into one tulip-shaped tasting glass, the glass and the neck of the bottle filling the lower 70% of the frame. The stream is thin and continuous with slight motion blur, the surface in the glass still moving, the glass about one third full. Fine condensation beads on the bowl and one faint fingerprint shows near the stem. The surface is raw dark wood with one small scratch. The background is deep charcoal with a cool tone, falling to near black. The camera sits level with the liquid surface. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 술 색이 실물과 같은가 / 잔이 3분의 1만 찼는가 / 물줄기가 굳어 보이지 않는가
+
+■ 8번 설 술상
+참조 사진: 새 병 정면, 새 병 45도
+얹을 문구: 설 술상에 한 병. / 차갑게, 또는 얼음 하나
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. Use the attached photo of the new bottle as the only bottle reference. Keep the bottle silhouette, glass color, cap and proportions exactly the same as the reference image. A candid photograph of a small Korean home table on a winter evening, shot mid-meal. Sliced boiled pork suyuk on a white porcelain plate and a plate of golden Korean jeon fill the lower 60% of the frame, one slice already lifted out of place. The bottle stands at the upper right with its cap lying beside it and two half-filled tasting glasses at different levels. An adult hand reaches in from the left frame edge with stainless steel chopsticks, mid-motion. Korean table setting with stainless steel spoons, small white side-dish bowls and a plate of napa cabbage leaves. One warm pendant lamp above the table is the key source, with cool window spill from the left. 35mm, f/2.0, seated eye level, 1.2m distance. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 일식·중식 상차림이 아닌가 / 젓가락과 손이 자연스러운가 / 병이 음식에 묻히지 않는가
+
+■ 9번 한 병, 두 병
+참조 사진: 새 병 정면, 새 병 45도
+얹을 문구: 1병 65,000원 2병 120,000원 / 선물상자 없이 병으로 보내드립니다
+
+High-end product photograph with a lived-in, editorial feel rather than a sterile catalog look. Shot on a Canon EOS R5 with a 100mm macro lens at f/5.6, single large softbox from the upper left with a black flag on the right creating a deep falloff, visible specular highlight along the bottle shoulder. Natural surface imperfections retained: faint dust, slight reflection variance, uneven surface grain. Use the attached photo of the new bottle as the only bottle reference. Keep the bottle silhouette, glass color, cap and proportions exactly the same as the reference image. Exactly three identical bottles stand on a single slab of pale granite against a plain cool off-white wall, arranged as two clearly separate groups: one bottle alone on the left, and a pair standing close together on the right, with a wide empty gap between the groups. The bottles fill 60% of the frame height and sit in the middle of the frame. Soft contact shadows fall to the right. The scene contains only the bottles and the stone. The camera sits at bottle mid-height, straight on. Aspect ratio 3:4, 2K resolution. The upper 20% and the lower 20% of the frame are left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 병이 정확히 3개인가 / 1병과 2병이 구분되는가 / 상자가 생기지 않았는가
+
+■ 10번 마감과 발송
+참조 사진: 새 병 정면, 새 병 45도, 실제 택배 상자
+얹을 문구: 24일에 닫고, 25일에 보냅니다. / 777병이 먼저 끝나면 그날 닫습니다
+
+Photographic realism, candid documentary style, unposed and captured mid-moment. Shot on a Sony A7 IV, available light only, ISO 1600 with mild visible grain. Slightly imperfect focus, one element cropped by the frame edge, composition intentionally off-center. Colors slightly desaturated, blacks gently lifted. Real surface texture visible, including wood grain, condensation and fingerprints on glass. Use the attached photo of the new bottle as the only bottle reference. Keep the bottle silhouette, glass color, cap and proportions exactly the same as the reference image. A candid documentary photograph of a packing table in a one-person Korean distillery early on a winter morning. In the center, a pair of adult working hands lowers one bottle wrapped in plain protective paper cushioning into a plain brown corrugated shipping carton, mid-motion with slight blur, filling the lower 65% of the frame. Several closed plain cartons are stacked unevenly behind, falling out of focus, with a tape dispenser and paper scraps on the table. The person's torso is visible at the top, the face outside the frame. Cool window light from the left is the only source, with deep shadow on the right. 35mm, f/2.0, 60-degree angle, 0.7m distance. Aspect ratio 3:4, 2K resolution. The upper 25% of the frame is left as clean, simple negative space for a text overlay. No text, letters, numbers, or logos anywhere in the image. The bottle label area is left completely plain and unlettered. No fully front-facing faces; faces are turned, cropped, or occluded.
+
+검수: 손가락이 자연스러운가 / 고급 선물상자로 보이지 않는가 / 상자에 글자·송장이 없는가
